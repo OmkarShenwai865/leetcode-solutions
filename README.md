@@ -232,6 +232,7 @@
 | [3614-process-string-with-special-operations-ii](https://github.com/OmkarShenwai865/leetcode-solutions/tree/master/3614-process-string-with-special-operations-ii) |
 | [3713-longest-balanced-substring-i](https://github.com/OmkarShenwai865/leetcode-solutions/tree/master/3713-longest-balanced-substring-i) |
 | [3838-weighted-word-mapping](https://github.com/OmkarShenwai865/leetcode-solutions/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/OmkarShenwai865/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -366,6 +367,7 @@
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/OmkarShenwai865/leetcode-solutions/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
 | [3783-mirror-distance-of-an-integer](https://github.com/OmkarShenwai865/leetcode-solutions/tree/master/3783-mirror-distance-of-an-integer) |
 | [3870-count-commas-in-range](https://github.com/OmkarShenwai865/leetcode-solutions/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/OmkarShenwai865/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -517,6 +519,7 @@
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/OmkarShenwai865/leetcode-solutions/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3701-compute-alternating-sum](https://github.com/OmkarShenwai865/leetcode-solutions/tree/master/3701-compute-alternating-sum) |
 | [3838-weighted-word-mapping](https://github.com/OmkarShenwai865/leetcode-solutions/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/OmkarShenwai865/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
